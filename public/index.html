@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyed: Notepad for Mac with syntax highlighting</title>
+<meta name="description" content="Skyed is a small, fast text editor for the Mac: like Notepad, with syntax highlighting. Opens files up to 100 MB. Free, open source and never online.">
+<link rel="canonical" href="https://skyed.skyak.tech/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#04071f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skyed">
+<meta property="og:url" content="https://skyed.skyak.tech/">
+<meta property="og:title" content="Skyed: Notepad for Mac with syntax highlighting">
+<meta property="og:description" content="A small, fast text editor for the Mac. Open a file, read it, change a few lines, save, close.">
+<meta property="og:image" content="https://skyed.skyak.tech/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Skyed icon next to the words: Notepad for Mac, with syntax highlighting">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://skyed.skyak.tech/#website",
+      "name": "Skyed",
+      "url": "https://skyed.skyak.tech/",
+      "publisher": { "@id": "https://skyak.tech/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://skyak.tech/#organization",
+      "name": "Skyak Tech",
+      "url": "https://skyak.tech/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://skyed.skyak.tech/#app",
+      "name": "Skyed",
+      "description": "A small, fast text editor for the Mac: Notepad with syntax highlighting.",
+      "url": "https://skyed.skyak.tech/",
+      "image": "https://skyed.skyak.tech/icon-512.png",
+      "screenshot": "https://skyed.skyak.tech/skyed-light.webp",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "macOS 27 or newer",
+      "processorRequirements": "Apple silicon",
+      "downloadUrl": "https://github.com/skyaktech/skyed/releases/latest",
+      "license": "https://github.com/skyaktech/skyed/blob/main/LICENSE",
+      "isAccessibleForFree": true,
+      "sameAs": "https://github.com/skyaktech/skyed",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://skyak.tech/#organization" }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="/">Skyed</a>
+  <nav aria-label="Main">
+    <a href="#compare">Compare</a>
+    <a href="#questions">Questions</a>
+    <a href="https://github.com/skyaktech/skyed">GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="pitch">
+      <h1>Notepad for Mac, with syntax <span class="last">highlighting<svg class="caret" viewBox="190 150 644 732" aria-hidden="true"><path fill="currentColor" d="M250 160C204 198 184 264 206 322C234 394 336 434 430 436L472 620L472 764C472 794 454 806 414 806L388 806L388 872L636 872L636 806L610 806C570 806 552 794 552 764L552 620L594 436C688 434 790 394 818 322C840 264 820 198 774 160C780 216 778 264 752 292C716 332 634 358 538 360L512 520L486 360C390 358 308 332 272 292C246 264 244 216 250 160Z"/></svg></span></h1>
+      <p class="lead">Skyed is a small, fast text editor.<br>Open a file, read it, change a few lines, save, close.</p>
+    </div>
+    <img class="icon" src="/icon.webp" width="160" height="160" alt="Skyed app icon">
+
+    <div class="get">
+      <div class="command">
+        <code id="brew">brew install skyaktech/tap/skyed</code>
+        <button type="button" id="copy" hidden>Copy</button>
+      </div>
+      <a class="button" href="https://github.com/skyaktech/skyed/releases/latest">Download from GitHub</a>
+    </div>
+    <p class="needs">Free and open source. Needs a Mac with Apple silicon and macOS 27 or newer.</p>
+  </section>
+
+  <picture class="shot">
+    <source srcset="/skyed-dark.webp" media="(prefers-color-scheme: dark)">
+    <img src="/skyed-light.webp" width="900" height="724" fetchpriority="high" alt="Skyed on macOS with three tabs open, showing a Rust file with line numbers and colored syntax">
+  </picture>
+
+  <section>
+    <h2>What it does</h2>
+    <dl class="features">
+      <div>
+        <dt>Highlights six languages</dt>
+        <dd>JSON, JavaScript, TypeScript, Rust, Markdown and HTML, in files up to 1 MB.</dd>
+      </div>
+      <div>
+        <dt>Opens big files</dt>
+        <dd>Up to 100 MB, also with very long lines.</dd>
+      </div>
+      <div>
+        <dt>Finds and replaces</dt>
+        <dd>Plain text or regular expressions. One undo takes back a Replace All.</dd>
+      </div>
+      <div>
+        <dt>Opens from the terminal</dt>
+        <dd><code>skyed main.rs:42</code> opens the file at line 42.</dd>
+      </div>
+      <div>
+        <dt>Leaves your text alone</dt>
+        <dd>A file you didn’t edit saves back byte for byte the same.</dd>
+      </div>
+      <div>
+        <dt>Stays offline</dt>
+        <dd>Skyed never uses the network, so nothing you open leaves your Mac.</dd>
+      </div>
+    </dl>
+    <p class="without">It also has tabs, line numbers, and light and dark themes that follow macOS. There is no autocomplete, AI, Git, project folders or plugins, and that is on purpose.</p>
+  </section>
+
+  <section>
+    <h2>How fast it is</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Speed measurements">
+      <table class="speed">
+        <thead><tr><th scope="col">With a file of</th><th scope="col">100 KB</th><th scope="col">100 MB</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Start, until the text is visible</th><td>305 ms</td><td>690 ms</td></tr>
+          <tr><th scope="row">Key press, until it is on screen</th><td>26 ms</td><td>26 ms</td></tr>
+          <tr><th scope="row">Memory</th><td>38 MB</td><td>251 MB</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Medians, measured on 26 December 2026 with an M4 Max, a 120 Hz screen and macOS 27.0.1. <a href="https://github.com/skyaktech/skyed#how-fast-it-is">All numbers and how they were measured</a></p>
+  </section>
+
+  <section id="compare">
+    <h2>Compared with other Mac editors</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="Comparison of Mac text editors">
+      <table class="compare">
+        <thead>
+          <tr><th scope="col">Editor</th><th scope="col">Memory with a 100 KB file</th><th scope="col">App size</th><th scope="col">Languages</th><th scope="col">Runs on</th></tr>
+        </thead>
+        <tbody>
+          <tr class="us"><th scope="row">Skyed</th><td><span class="bar b1"></span>38 MB</td><td>6 MB</td><td>6</td><td>macOS 27</td></tr>
+          <tr><th scope="row">Moped</th><td><span class="bar b2"></span>94 MB</td><td>11 MB</td><td>24</td><td>macOS 14</td></tr>
+          <tr><th scope="row">CotEditor</th><td><span class="bar b3"></span>184 MB</td><td>139 MB</td><td>60+</td><td>macOS 26</td></tr>
+          <tr><th scope="row">Zed Preview</th><td><span class="bar b4"></span>463 MB</td><td>192 MB</td><td>Many</td><td>macOS 12</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>All four are open source and free to use. If you need more languages or have an older macOS, try Moped or CotEditor. If you want projects, extensions and AI, try Zed.</p>
+    <p class="note">Memory was measured in December 2026 on the same M4 Max with the same Rust file, 5 seconds after opening, with <a href="https://github.com/skyaktech/skyed/tree/main/bench">Skyed’s own open-source tool</a>. Versions: Skyed 1.0.0, Moped 3.0.2, CotEditor 7.2.1, Zed Preview 1.34.0. “Runs on” is the oldest macOS that works.</p>
+  </section>
+
+  <section id="questions">
+    <h2>Questions</h2>
+    <div class="faq">
+      <h3>Is there a Notepad for Mac?</h3>
+      <p>Not from Microsoft. macOS comes with TextEdit, but it starts in rich text and doesn’t highlight code. Skyed is closer to Notepad: plain text only, quick to open, and gone when you close the window. It isn’t connected to Microsoft or Notepad++.</p>
+
+      <h3>Is Skyed free?</h3>
+      <p>Yes. It is open source under the <a href="https://github.com/skyaktech/skyed/blob/main/LICENSE">MIT license</a>, with no paid version and no account.</p>
+
+      <h3>How do I install it?</h3>
+      <p>With <a href="https://brew.sh">Homebrew</a>, run <code>brew install skyaktech/tap/skyed</code>. That installs the app and the <code>skyed</code> command. Without Homebrew, download the zip from <a href="https://github.com/skyaktech/skyed/releases/latest">GitHub</a>, open it, and move Skyed to Applications. macOS asks once whether you are sure, so click Open.</p>
+
+      <h3>Does it work on Intel Macs?</h3>
+      <p>No. Skyed needs Apple silicon (M1 or newer) and macOS 27 or newer.</p>
+
+      <h3>Can it open a large JSON or log file?</h3>
+      <p>Yes, up to 100 MB. A 100 MB file shows its first screen in 0.7 seconds on an M4 Max. Above 1 MB, highlighting switches off to save memory.</p>
+
+      <h3>What about other file types?</h3>
+      <p>Any text file opens. If its language isn’t one of the six, you see it without colors.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Skyed is made by <a href="https://skyak.tech/">Skyak Tech</a>. <a href="https://github.com/skyaktech/skyed">Source code</a> and <a href="https://github.com/skyaktech/skyed/issues">bug reports</a> are on GitHub.</p>
+  <p>This website counts visits with Cloudflare Web Analytics, without cookies. The app counts nothing.</p>
+</footer>
+
+<script src="/copy.js" defer></script>
+</body>
+</html>
