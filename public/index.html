@@ -91,10 +91,12 @@
     <p class="needs">Free and open source. Needs a Mac with Apple silicon and macOS 27 or newer.</p>
   </section>
 
-  <picture class="shot">
-    <source srcset="/skyed-dark.webp" media="(prefers-color-scheme: dark)">
-    <img src="/skyed-light.webp" width="900" height="724" fetchpriority="high" alt="Skyed on macOS with three tabs open, showing a Rust file with line numbers and colored syntax">
-  </picture>
+  <div class="shot" id="shot">
+    <img class="dark" src="/skyed-dark.webp" width="900" height="732" fetchpriority="high" alt="Skyed in dark mode with three tabs open, showing a Rust file with line numbers and colored syntax">
+    <img class="light" src="/skyed-light.webp" width="900" height="732" fetchpriority="high" alt="Skyed in light mode, showing the same program in TypeScript">
+    <input type="range" id="split" min="0" max="100" step="any" value="42" aria-label="Compare dark and light mode" hidden>
+    <span class="handle" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></span>
+  </div>
 
   <section>
     <h2>What it does</h2>
@@ -191,5 +193,6 @@
 </footer>
 
 <script src="/copy.js" defer></script>
+<script src="/compare.js" defer></script>
 </body>
 </html>
