@@ -150,6 +150,9 @@ h1 {
 .shot {
   --split: 42%;
   position: relative;
+  cursor: ew-resize;
+  touch-action: pan-y pinch-zoom; /* Vertical swipes scroll the page. */
+  -webkit-tap-highlight-color: transparent;
   border-radius: 2.4% / 2.95%; /* The corners of the window, at any size. Only shapes the shadow: the images are transparent there. */
   box-shadow: 0 0 3px light-dark(rgb(16 70 105 / 0.4), transparent), 0 24px 48px -16px light-dark(rgb(16 70 105 / 0.35), rgb(0 0 0 / 0.7));
 }
@@ -157,24 +160,12 @@ h1 {
 .shot .dark { clip-path: inset(0 calc(100% - var(--split)) 0 0); }
 .shot .light { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--split)); }
 
-/* The slider is invisible, on top of the handle. It sticks out by half a thumb on both sides, so the thumb is always centered on the split. */
-.shot input {
-  position: absolute;
-  z-index: 1;
-  top: 0;
-  left: -22px;
-  width: calc(100% + 44px);
-  height: 100%;
-  margin: 0;
-  appearance: none;
-  opacity: 0;
-  cursor: ew-resize;
-  touch-action: pan-y;
-}
+.shot > * { pointer-events: none; } /* The mouse and touches go to .shot itself. */
+.shot input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; }
+
+/* Without JavaScript the split stays where it is. */
+.shot:has(input[hidden]) { cursor: auto; }
 .shot input[hidden], .shot input[hidden] + .handle { display: none; }
-.shot input::-webkit-slider-runnable-track { height: 100%; }
-.shot input::-webkit-slider-thumb { appearance: none; width: 44px; height: 100%; }
-.shot input::-moz-range-thumb { width: 44px; height: 100%; border: 0; }
 
 .handle {
   position: absolute;
